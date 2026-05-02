@@ -1,0 +1,180 @@
+*{
+     font-family: "Titillium Web", sans-serif;
+}
+
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+}
+
+.nav-link{
+    color: azure;
+}
+form .btn{
+    background-color: #9C27B0;
+    color: azure;
+}
+
+form .btn:hover{
+    background-color: #89109e;
+    color: azure;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-nav .nav-item{
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 20px;
+}
+
+.banner{
+    height: 100vh;
+    width: 100%;
+}
+.background{
+    position: absolute;
+    z-index: -1;
+
+}
+.hero{
+    height: 70vh;
+    z-index: 1;
+}
+.hero-content h1{
+    font-weight: 700;
+    color: azure;
+}
+.hero-content p{
+    color: azure;
+    font-weight: 500;
+    font-size: 20px;
+}
+.hero-content button{
+    
+    border: none;
+    border-radius: 10px;
+    color: white;
+    background-color: #9C27B0;
+}
+.hero-content button:hover{
+    background-color: #89109e;
+}
+
+#herobutton a{
+    color: azure;
+    text-decoration: none;
+}
+.trending{
+    background-color: #0B0033;
+}
+
+.card-body{
+    color: azure;
+    background: linear-gradient(180deg, #0B0033, #3A1C5A);
+}
+.action{
+    background: #e2e8f0;
+}
+.action h1{
+    color: black;
+    background: #e2e8f0;
+    text-align: center;
+    padding: 10px;
+    position: sticky;
+    top: 70px;
+    z-index: 1;
+    font-weight: 600;
+
+}
+.viewmore{
+    padding: 20px;
+    font-size: 20px;
+}
+
+
+.racing{
+    background: #e2e8f0;
+}
+.racing h1{
+    color: black;
+    background: #e2e8f0;
+    text-align: center;
+    padding: 10px;
+    position: sticky;
+    top:70px;
+    z-index: 2;
+    font-weight: 600;
+
+}
+
+.adventure{
+    background: #e2e8f0;
+}
+.adventure h1{
+    color: black;
+    background: #e2e8f0;
+    text-align: center;
+    padding: 10px;
+    position: sticky;
+    top:70px;
+    z-index: 2;
+    font-weight: 600;
+
+}
+.sports{
+        background: #e2e8f0;
+}
+.sports h1{
+    color: black;
+    background: #e2e8f0;
+    text-align: center;
+    padding: 10px;
+    position: sticky;
+    top:70px;
+    z-index: 2;
+    font-weight: 600;
+
+}
+
+.footer{
+   padding: 20px;
+   background: #e2e8f0;
+}
+
+.footer .container{
+    margin-top: 40px;
+    background: linear-gradient(180deg, #0B0033, #3A1C5A);
+    border-radius: 20px;
+    color: #9C27B0;
+
+}
+
+footer .row{
+    padding: 40px;
+}
+
+.footnav li a{
+    text-decoration: none;
+    color: #9C27B0;
+    margin-left: 10px;
+}
+
+.footnav li a:hover{
+    color: azure;
+}
+
+.footnav li:hover{
+    color: azure;
+}
+.icons i{
+    color: #89109e;
+    padding-bottom: 30px;
+}
+
+.icons i:hover{
+    color: azure;
+}
