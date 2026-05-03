@@ -31,43 +31,23 @@ form .btn:hover{
     font-size: 20px;
 }
 
-.banner{
-    height: 100vh;
-    width: 100%;
-}
-.background{
-    position: absolute;
-    z-index: -1;
-
-}
-.hero{
-    height: 70vh;
-    z-index: 1;
-}
-.hero-content h1{
-    font-weight: 700;
-    color: azure;
-}
-.hero-content p{
-    color: azure;
-    font-weight: 500;
-    font-size: 20px;
-}
-.hero-content button{
-    
-    border: none;
-    border-radius: 10px;
-    color: white;
-    background-color: #9C27B0;
-}
-.hero-content button:hover{
-    background-color: #89109e;
+.banner {
+  height: 100vh;
+  overflow: hidden;
 }
 
-#herobutton a{
-    color: azure;
-    text-decoration: none;
+.banner-img {
+  height: 100vh;
+  object-fit: cover;
 }
+
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+
+
 .trending{
     background-color: #0B0033;
 }
